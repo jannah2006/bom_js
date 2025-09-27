@@ -1,0 +1,13 @@
+body{
+    height: 1000px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    left: 0;
+    transition: 1s;
+}
+p{
+    margin-top: 100px;
+}
